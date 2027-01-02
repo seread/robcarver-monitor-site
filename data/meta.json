@@ -1,0 +1,49 @@
+{
+ "repo": {
+  "owner": "robcarver17",
+  "name": "reports",
+  "url": "https://github.com/robcarver17/reports",
+  "branch": "master",
+  "desc": "robcarver17（Rob Carver，pysystemtrade 作者）自动生成的期货交易报告与诊断仓库"
+ },
+ "generated_at": "2027-01-02T00:30:39Z",
+ "head": "5e85611e71abc17bc384056f7ae9a2de7e86a526",
+ "head_short": "5e85611e",
+ "head_date": "2027-01-01T23:30:01Z",
+ "first_date": "2021-10-04T15:55:12+01:00",
+ "counts": {
+  "commits": 1273,
+  "files_tracked": 944,
+  "pnl_reports": 1088,
+  "trade_reports": 1072,
+  "trade_reports_with_trades": 663,
+  "risk_reports": 1086,
+  "trades": 4475,
+  "tmp_artifacts": 918,
+  "tmp_present": 221,
+  "quality_warn": 160,
+  "quality_info": 968
+ },
+ "quality_counts": {
+  "fill_zero": 53,
+  "breaks_present": 538,
+  "title_missing": 109,
+  "missing_report": 147,
+  "outside_window": 2,
+  "merge_or_empty_commit": 10,
+  "stale_report": 8,
+  "page_no_period": 58,
+  "page_no_sr": 58,
+  "missing_component": 140,
+  "unknown_file": 1,
+  "placeholder": 2,
+  "date_us_format": 2
+ },
+ "sync_new_commits": 1,
+ "prev_head": "7477b9883782468445ab7caa6aac358592485da7",
+ "build_seconds": 2.1,
+ "build_mode": "sync",
+ "last_sync_at": "2027-01-02T00:30:39Z",
+ "dataset_sha256": "c4e120aac0b95c790db664e1c1df1c18854ec73079236e99a8e143fc05560726",
+ "bytes": 12968094
+}
